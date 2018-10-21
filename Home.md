@@ -1,2 +1,5 @@
 Welcome to the PlaneGame wiki!
-此处占坑，PlaneGame还在开发中。
+
+The document is coming soon.
+
+帮助文档还在编写中...
